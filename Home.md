@@ -1,0 +1,1 @@
+**Hackbrowser** is an open source, hackable browser that runs on [Electron](http://electron.atom.io/). Under the hood, it's using Node.js, Chromium, and V8 engine. 
